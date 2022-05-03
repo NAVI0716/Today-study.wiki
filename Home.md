@@ -4,7 +4,7 @@
 ## 리서치 목록
 
 ### 1.카카오([데이터실] (경력/신입) 카카오 데이터실 Data Scientist / Data Engineer 모집)
-* 필요조건:
+*>  필요조건:
 - Go, Python, Scala, Java, C/C++ 중 하나 이상의 언어에 능숙
 - SQL 또는 HiveQL에 능숙
 - Machine Learning / Time Series Analysis 문제에 대한 가설을 세우고 실험을 통해 결과를 도출하는 작업을 완결성 있게 해본 경험
